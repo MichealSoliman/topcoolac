@@ -33,6 +33,8 @@ RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
 # Remove .html from URL
 # =========================================================
 
+# Google verification files must open directly, without a redirect
+RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\.html$ [NC]
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
 RewriteRule ^(.+)\.html$ /$1 [R=301,L]
 
