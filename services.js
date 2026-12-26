@@ -10,6 +10,7 @@ const servicesLinks = [
     { name: "تركيب مكيفات شباك بجدة", url: "/window-ac-installation-jeddah/" },
     { name: "فني مكيفات بجدة", url: "/ac-technician-in-jeddah/" },
     { name: "تأسيس مكيفات بجدة", url: "/ac-foundation-jeddah/" },
+    { name: "تعقيم المكيفات بجدة", url: "/ac-sterilization-jeddah/" },
 ];
     
 document.addEventListener('DOMContentLoaded', () => {

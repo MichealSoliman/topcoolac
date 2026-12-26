@@ -53,232 +53,248 @@
     <!-- JSON-LD Structured Data Schema Markup -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "HVACBusiness",
-          "@id": "https://topcoolac.com/#hvac",
-          "name": "توب كوول",
-          "url": "https://topcoolac.com/",
-          "image": "https://topcoolac.com/assets/img/ac-freon-recharging-in-jeddah.webp",
-          "logo": "https://topcoolac.com/assets/img/logo.webp",
-          "telephone": "+966544516970",
-          "priceRange": "$$",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "جدة",
-            "addressRegion": "منطقة مكة المكرمة",
-            "addressCountry": "SA"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 21.543333,
-            "longitude": 39.172778
-          },
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday",
-              "Sunday"
-            ],
-            "opens": "00:00",
-            "closes": "23:59"
-          },
-          "areaServed": {
-            "@type": "City",
-            "name": "جدة"
-          }
-        },
-        {
-          "@type": "Service",
-          "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#service",
-          "name": "شحن فريون المكيفات بجدة",
-          "serviceType": "AC Freon Recharging Services",
-          "url": "https://topcoolac.com/ac-freon-recharging-in-jeddah/",
-          "provider": {
-            "@id": "https://topcoolac.com/#hvac"
-          },
-          "areaServed": {
-            "@type": "City",
-            "name": "جدة"
-          },
-          "description": "خدمات كشف تسريب الفريون وسحب الهواء بالفاكيوم وإعادة شحن غاز الفريون الأصلي بالميزان لمكيفات السبليت والشباك والمركزية بجدة.",
-          "offers": {
-            "@type": "Offer",
-            "priceSpecification": {
-              "@type": "PriceSpecification",
-              "minPrice": 150,
-              "priceCurrency": "SAR"
-            },
-            "url": "https://topcoolac.com/prices/"
-          }
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#breadcrumb",
-          "itemListElement": [
+        "@context": "https://schema.org",
+        "@graph": [
             {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "الرئيسية",
-              "item": "https://topcoolac.com/"
+                "@type": "HVACBusiness",
+                "@id": "https://topcoolac.com/#hvac",
+                "name": "توب كوول",
+                "url": "https://topcoolac.com/",
+                "image": "https://topcoolac.com/assets/img/ac-freon-recharging-in-jeddah.webp",
+                "logo": "https://topcoolac.com/assets/img/logo.webp",
+                "telephone": "+966544516970",
+                "priceRange": "$$",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "جدة",
+                    "addressRegion": "منطقة مكة المكرمة",
+                    "addressCountry": "SA"
+                },
+                "geo": {
+                    "@type": "GeoCoordinates",
+                    "latitude": 21.543333,
+                    "longitude": 39.172778
+                },
+                "openingHoursSpecification": {
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": [
+                        "Monday",
+                        "Tuesday",
+                        "Wednesday",
+                        "Thursday",
+                        "Friday",
+                        "Saturday",
+                        "Sunday"
+                    ],
+                    "opens": "00:00",
+                    "closes": "23:59"
+                },
+                "areaServed": {
+                    "@type": "City",
+                    "name": "جدة"
+                }
             },
             {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "خدمات التكييف",
-              "item": "https://topcoolac.com/#services"
+                "@type": "Service",
+                "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#service",
+                "name": "شحن فريون المكيفات بجدة",
+                "serviceType": "AC Freon Recharging Services",
+                "url": "https://topcoolac.com/ac-freon-recharging-in-jeddah/",
+                "provider": {
+                    "@id": "https://topcoolac.com/#hvac"
+                },
+                "areaServed": {
+                    "@type": "City",
+                    "name": "جدة"
+                },
+                "description": "خدمات كشف تسريب الفريون وسحب الهواء بالفاكيوم وإعادة شحن غاز الفريون الأصلي بالميزان لمكيفات السبليت والشباك والمركزية بجدة.",
+                "offers": {
+                    "@type": "Offer",
+                    "priceSpecification": {
+                        "@type": "PriceSpecification",
+                        "minPrice": 150,
+                        "priceCurrency": "SAR"
+                    },
+                    "url": "https://topcoolac.com/prices/"
+                }
             },
             {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "شحن فريون المكيفات بجدة",
-              "item": "https://topcoolac.com/ac-freon-recharging-in-jeddah/"
+                "@type": "BreadcrumbList",
+                "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "الرئيسية",
+                        "item": "https://topcoolac.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "خدمات التكييف",
+                        "item": "https://topcoolac.com/#services"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "شحن فريون المكيفات بجدة",
+                        "item": "https://topcoolac.com/ac-freon-recharging-in-jeddah/"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "ما هي أفضل شركة شحن فريون المكيفات بجدة؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "اختيار شركة شحن فريون مناسبة يعتمد على طريقة الفحص وجودة تنفيذ الخدمة ومدى الالتزام بمواصفات المكيف. تقدم توب كوول خدمة فحص وشحن الفريون بجدة مع التحقق من سبب نقص غاز التبريد وتحديد النوع والكمية المناسبة للجهاز."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كم سعر شحن فريون مكيف سبليت بجدة؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "يبدأ سعر شحن فريون مكيف سبليت بجدة من 150 ريال، ويتحدد السعر النهائي حسب نوع الغاز والكمية والمواد المطلوبة."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كيف أعرف أن مكيف الهواء يحتاج إلى شحن فريون؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "أبرز علامات نقص الفريون هي: خروج هواء دافئ أو قليل البرودة، تكون طبقة ثلج على المواسير النحاسية الخارجية، استمرار عمل الكمبروسر بدون فصل، وارتفاع فاتورة الكهرباء."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل ينقص الفريون من المكيف بمرور الوقت تلقائياً؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "غاز التبريد يعمل داخل دائرة مغلقة ولا يفترض أن ينقص كجزء طبيعي من التشغيل. إذا انخفضت الشحنة فقد يكون هناك تسريب أو سبب آخر يحتاج إلى فحص، لذلك يفضل تحديد السبب قبل إعادة الشحن."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "ما الفرق بين فريون R410A وفريون R22؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "R410A وR22 نوعان مختلفان من غازات التبريد، ولكل منهما خصائص ومواصفات تشغيل مختلفة. يجب استخدام نوع الغاز المحدد للمكيف من الشركة المصنعة وعدم استبداله أو خلطه بغيره."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تقومون بإصلاح مكان التسريب قبل شحن الفريون؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "عند اكتشاف تسريب في دائرة التبريد، يتم تحديد مصدره ومعالجته حسب حالة المكيف قبل إعادة الشحن، حتى لا يستمر فقدان غاز التبريد بعد الخدمة."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "ما أهمية عملية سحب الفاكيوم (Vacuuming) قبل الشحن؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "تساعد عملية الفاكيوم على إزالة الهواء والرطوبة من دائرة التبريد قبل الشحن عند الحاجة، بما يتوافق مع إجراءات الخدمة ونوع النظام."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كيف تميز بين الفريون الأصلي والفريون المغشوش؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "يمكن التحقق من نوع غاز التبريد ومصدره من بيانات الأسطوانة والمنتج المستخدم، والأهم هو استخدام الغاز المتوافق مع مواصفات المكيف وعدم خلط أنواع مختلفة من غازات التبريد. عند الشحن يجب الرجوع إلى بيانات الجهاز لتحديد النوع والكمية المناسبة."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تقدمون ضماناً على خدمة شحن الفريون بجدة؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "نعم، تمنح توب كوول ضماناً مكتوباً يصل إلى 3 أشهر على عدم تسريب الفريون وعلى كفاءة التبريد بعد عملية الإصلاح والشحن."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كم يستغرق وقت فحص وشحن فريون المكيف؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "تختلف مدة الخدمة حسب حالة المكيف، كمية النقص، وجود تسريب، وحاجة النظام إلى إصلاح أو تفريغ وشحن. لذلك لا توجد مدة ثابتة مناسبة لجميع الحالات."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تشحنون فريون المكيفات المركزية والدكت بجدة؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "تختلف إمكانية خدمة المكيفات المركزية والباكيج والتشيلرات حسب نوع النظام وحالته، ويمكن تحديد إمكانية الفحص والشحن بعد معرفة بيانات الجهاز وطبيعة العطل."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تشحنون فريون مكيفات الشباك والمكيفات الكاسيت؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "يمكن فحص وشحن عدد من أنواع المكيفات مثل السبليت والشباك والكاسيت وغيرها حسب نوع الجهاز ونظام غاز التبريد المستخدم، ويتم التأكد من إمكانية الخدمة حسب الموقع والجهاز."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "ما الذي يحدث إذا تم شحن الفريون بزيادة عن الحد المسموح؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "زيادة كمية غاز التبريد عن الكمية المحددة للمكيف قد تؤثر في ضغوط التشغيل وأداء دائرة التبريد، لذلك يجب تحديد الكمية المناسبة بالرجوع إلى بيانات الجهاز وطريقة الشحن الصحيحة."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تؤثر سرعة شحن الفريون على أداء الضاغط؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "طريقة شحن غاز التبريد تعتمد على نوع الغاز وتصميم النظام وإجراءات الشركة المصنعة. لذلك يجب تنفيذ عملية الشحن بالطريقة المناسبة لنوع المكيف وتجنب إضافة الغاز بشكل عشوائي."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "ما هي الأحياء التي تغطونها في جدة لشحن الفريون؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "تتوفر الخدمة في عدد من أحياء جدة، ويمكن التأكد من إمكانية الوصول إلى موقعك عند التواصل مع توب كوول. وتشمل المناطق المذكورة في الصفحة أحياء مثل الشاطئ، أبحر، السلامة، الزهراء، الروضة، الحمدانية، الصفا، المروة، السامر والفيحاء."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كيف يمكنني حجز موعد شحن فريون مع توب كوول بجدة؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "يمكنك التواصل مع توب كوول على 0544516970 أو عبر الواتساب للاستفسار عن الخدمة وتنسيق موعد مناسب حسب موقعك وتوفر الفنيين."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "كم سعر تعبئة فريون مكيف شباك؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "يبدأ سعر تعبئة فريون مكيف الشباك من 150 ريال، ويتحدد السعر النهائي حسب نوع الغاز والكمية والمواد المطلوبة لإصلاح التسريب."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "هل تعبئة الفريون هي نفسها شحن الفريون؟",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "نعم، التعبئة والشحن تعنيان إعادة غاز التبريد إلى المستوى الصحيح، ويجب قبلها كشف مكان التسريب وإصلاحه."
+                        }
+                    }
+                ]
             }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://topcoolac.com/ac-freon-recharging-in-jeddah/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "ما هي أفضل شركة شحن فريون المكيفات بجدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "اختيار شركة شحن فريون مناسبة يعتمد على طريقة الفحص وجودة تنفيذ الخدمة ومدى الالتزام بمواصفات المكيف. تقدم توب كوول خدمة فحص وشحن الفريون بجدة مع التحقق من سبب نقص غاز التبريد وتحديد النوع والكمية المناسبة للجهاز."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كم سعر شحن فريون مكيف سبليت بجدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "يبدأ سعر شحن فريون مكيف سبليت بجدة من 150 إلى 250 ريال للشحن الكامل، بينما يبدأ تزويد النقص البسيط من 100 ريال، وتوفر الشركة خصومات للكميات والفلل."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كيف أعرف أن مكيف الهواء يحتاج إلى شحن فريون؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "أبرز علامات نقص الفريون هي: خروج هواء دافئ أو قليل البرودة، تكون طبقة ثلج على المواسير النحاسية الخارجية، استمرار عمل الكمبروسر بدون فصل، وارتفاع فاتورة الكهرباء."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل ينقص الفريون من المكيف بمرور الوقت تلقائياً؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "غاز التبريد يعمل داخل دائرة مغلقة ولا يفترض أن ينقص كجزء طبيعي من التشغيل. إذا انخفضت الشحنة فقد يكون هناك تسريب أو سبب آخر يحتاج إلى فحص، لذلك يفضل تحديد السبب قبل إعادة الشحن."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "ما الفرق بين فريون R410A وفريون R22؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "R410A وR22 نوعان مختلفان من غازات التبريد، ولكل منهما خصائص ومواصفات تشغيل مختلفة. يجب استخدام نوع الغاز المحدد للمكيف من الشركة المصنعة وعدم استبداله أو خلطه بغيره."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تقومون بإصلاح مكان التسريب قبل شحن الفريون؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "عند اكتشاف تسريب في دائرة التبريد، يتم تحديد مصدره ومعالجته حسب حالة المكيف قبل إعادة الشحن، حتى لا يستمر فقدان غاز التبريد بعد الخدمة."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "ما أهمية عملية سحب الفاكيوم (Vacuuming) قبل الشحن؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "تساعد عملية الفاكيوم على إزالة الهواء والرطوبة من دائرة التبريد قبل الشحن عند الحاجة، بما يتوافق مع إجراءات الخدمة ونوع النظام."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كيف تميز بين الفريون الأصلي والفريون المغشوش؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "يمكن التحقق من نوع غاز التبريد ومصدره من بيانات الأسطوانة والمنتج المستخدم، والأهم هو استخدام الغاز المتوافق مع مواصفات المكيف وعدم خلط أنواع مختلفة من غازات التبريد. عند الشحن يجب الرجوع إلى بيانات الجهاز لتحديد النوع والكمية المناسبة."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تقدمون ضماناً على خدمة شحن الفريون بجدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "نعم، تمنح توب كوول ضماناً مكتوباً يصل إلى 3 أشهر على عدم تسريب الفريون وعلى كفاءة التبريد بعد عملية الإصلاح والشحن."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كم يستغرق وقت فحص وشحن فريون المكيف؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "تختلف مدة الخدمة حسب حالة المكيف، كمية النقص، وجود تسريب، وحاجة النظام إلى إصلاح أو تفريغ وشحن. لذلك لا توجد مدة ثابتة مناسبة لجميع الحالات."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تشحنون فريون المكيفات المركزية والدكت بجدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "تختلف إمكانية خدمة المكيفات المركزية والباكيج والتشيلرات حسب نوع النظام وحالته، ويمكن تحديد إمكانية الفحص والشحن بعد معرفة بيانات الجهاز وطبيعة العطل."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تشحنون فريون مكيفات الشباك والمكيفات الكاسيت؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "يمكن فحص وشحن عدد من أنواع المكيفات مثل السبليت والشباك والكاسيت وغيرها حسب نوع الجهاز ونظام غاز التبريد المستخدم، ويتم التأكد من إمكانية الخدمة حسب الموقع والجهاز."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "ما الذي يحدث إذا تم شحن الفريون بزيادة عن الحد المسموح؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "زيادة كمية غاز التبريد عن الكمية المحددة للمكيف قد تؤثر في ضغوط التشغيل وأداء دائرة التبريد، لذلك يجب تحديد الكمية المناسبة بالرجوع إلى بيانات الجهاز وطريقة الشحن الصحيحة."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "هل تؤثر سرعة شحن الفريون على أداء الضاغط؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "طريقة شحن غاز التبريد تعتمد على نوع الغاز وتصميم النظام وإجراءات الشركة المصنعة. لذلك يجب تنفيذ عملية الشحن بالطريقة المناسبة لنوع المكيف وتجنب إضافة الغاز بشكل عشوائي."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "ما هي الأحياء التي تغطونها في جدة لشحن الفريون؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "تتوفر الخدمة في عدد من أحياء جدة، ويمكن التأكد من إمكانية الوصول إلى موقعك عند التواصل مع توب كوول. وتشمل المناطق المذكورة في الصفحة أحياء مثل الشاطئ، أبحر، السلامة، الزهراء، الروضة، الحمدانية، الصفا، المروة، السامر والفيحاء."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "كيف يمكنني حجز موعد شحن فريون مع توب كوول بجدة؟",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "يمكنك التواصل مع توب كوول على 0544516970 أو عبر الواتساب للاستفسار عن الخدمة وتنسيق موعد مناسب حسب موقعك وتوفر الفنيين."
-              }
-            }
-          ]
-        }
-      ]
+        ]
     }
-  </script>
+</script>
 
     <style>
         body {
@@ -574,6 +590,8 @@
                         <a href="/ac-foundation-jeddah/"
                             class="block px-4 py-2.5 text-sm text-gray-700  hover:bg-primary/10 hover:text-primary transition-all duration-200 text-right border-t border-gray-100">تأسيس
                             مكيفات بجدة</a>
+                        <a href="/ac-sterilization-jeddah/"
+                            class="block px-4 py-2.5 text-sm text-gray-700  hover:bg-primary/10 hover:text-primary transition-all duration-200 text-right border-t border-gray-100">تعقيم المكيفات بجدة</a>
                     </div>
                 </div>
 
@@ -658,6 +676,8 @@
                         <li><a href="#company-intro"
                                 class="nav-item active block py-2.5 px-3 rounded-lg text-primary font-medium">شحن فريون
                                 المكيفات بجدة</a></li>
+                        <li><a href="#refill-split-window"
+                                class="nav-item block py-2.5 px-3 rounded-lg text-gray-700 font-medium">تعبئة فريون سبليت وشباك</a></li>
                         <li><a href="#freon-types"
                                 class="nav-item block py-2.5 px-3 rounded-lg text-gray-700 font-medium">أنواع غاز
                                 الفريون الأصلي والمغشوش</a></li>
@@ -796,6 +816,25 @@
                             مع سبب <a href="/blog/ac-not-cooling-causes/"
                                 class="text-secondary font-bold hover:underline">ضعف التبريد</a> أولًا.
                         </p>
+                    </section>
+
+                    <section id="refill-split-window" class="content-section mb-16">
+                        <h2
+                            class="text-2xl md:text-3xl font-bold text-primary mb-6 pb-3 border-b-2 border-secondary/30 flex items-center gap-3">
+                            <i class="fas fa-snowflake text-secondary"></i> تعبئة فريون المكيف السبليت والشباك بجدة
+                        </h2>
+                        <p class="text-gray-700 leading-loose text-base mb-5">تعبئة فريون المكيف هي نفسها شحن الفريون: إعادة غاز التبريد إلى المستوى الصحيح بعد إصلاح سبب النقص. وتختلف التفاصيل قليلاً حسب نوع المكيف:</p>
+                        <div class="overflow-x-auto rounded-xl border border-gray-200 shadow-sm mb-6">
+                        <table class="w-full text-right pricing-table text-sm">
+                        <thead><tr class="bg-primary text-white"><th class="p-4 font-bold">نوع المكيف</th><th class="p-4 font-bold">ما يتم في الزيارة</th><th class="p-4 font-bold">السعر</th></tr></thead>
+                        <tbody>
+                        <tr><td class="font-bold">مكيف سبليت</td><td>قياس الضغط من صمام الوحدة الخارجية، كشف التسريب وإصلاحه، ثم التعبئة</td><td>يبدأ من 150 ريال</td></tr>
+                        <tr><td class="font-bold">مكيف شباك</td><td>فحص الدائرة المغلقة وكشف التسريب، ثم التعبئة بالكمية المكتوبة على الجهاز</td><td>يبدأ من 150 ريال</td></tr>
+                        <tr><td class="font-bold">مكيف كاسيت أو مركزي</td><td>يحتاج معاينة لتحديد الكمية ومكان التسريب</td><td>يتحدد بعد المعاينة</td></tr>
+                        </tbody>
+                        </table>
+                        </div>
+                        <p class="text-gray-700 leading-loose text-base mb-5">السعر النهائي يعتمد على نوع الغاز (R22 أو R410A أو R32) والكمية والمواد المستخدمة في إصلاح التسريب، ونوضحه قبل بدء العمل. تفاصيل أكثر في <a href="/prices/" class="text-secondary font-bold hover:underline">أسعار خدمات المكيفات بجدة</a>، وقبل الطلب اقرأ <a href="/blog/ac-low-freon-signs/" class="text-secondary font-bold hover:underline">علامات نقص الفريون</a>.</p>
                     </section>
 
                     <!-- Section 2: أنواع غاز الفريون الأصلي والمغشوش (المقال الموسع 500+ كلمة) -->
@@ -1654,8 +1693,7 @@
                                 </button>
                                 <div class="faq-content">
                                     <p class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">
-                                        يبدأ سعر شحن فريون مكيف سبليت بجدة لدى توب كوول من 150 إلى 250 ريال للشحن الشامل
-                                        بالميزان والفاكيوم، وتوفر الشركة خصومات للكميات والفلل.
+                                        يبدأ سعر شحن فريون مكيف سبليت بجدة من 150 ريال، ويتحدد السعر النهائي حسب نوع الغاز والكمية والمواد المطلوبة.
                                     </p>
                                 </div>
                             </div>
@@ -1879,6 +1917,26 @@
                                         يمكنك التواصل مع توب كوول على 0544516970 أو عبر الواتساب للاستفسار عن الخدمة
                                         وتنسيق موعد مناسب حسب موقعك وتوفر الفنيين.
                                     </p>
+                                </div>
+                            </div>
+                                                    <div class="border border-gray-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                                <button
+                                    class="w-full flex justify-between items-center p-5 text-right font-bold text-primary faq-toggle hover:bg-gray-50 transition">
+                                    <span>17. كم سعر تعبئة فريون مكيف شباك؟</span>
+                                    <i class="fas fa-chevron-down text-secondary transition-transform"></i>
+                                </button>
+                                <div class="faq-content">
+                                    <p class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">يبدأ سعر تعبئة فريون مكيف الشباك من 150 ريال، ويتحدد السعر النهائي حسب نوع الغاز والكمية والمواد المطلوبة لإصلاح التسريب.</p>
+                                </div>
+                            </div>
+                            <div class="border border-gray-200 rounded-xl overflow-hidden bg-white shadow-sm">
+                                <button
+                                    class="w-full flex justify-between items-center p-5 text-right font-bold text-primary faq-toggle hover:bg-gray-50 transition">
+                                    <span>18. هل تعبئة الفريون هي نفسها شحن الفريون؟</span>
+                                    <i class="fas fa-chevron-down text-secondary transition-transform"></i>
+                                </button>
+                                <div class="faq-content">
+                                    <p class="p-5 text-gray-600 text-sm leading-relaxed border-t border-gray-100">نعم، التعبئة والشحن تعنيان إعادة غاز التبريد إلى المستوى الصحيح، ويجب قبلها كشف مكان التسريب وإصلاحه.</p>
                                 </div>
                             </div>
                         </div>
